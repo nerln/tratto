@@ -99,7 +99,7 @@ struct Archivio2020: Decodable, Sendable {
     var eventi: [Evento]
 
     static func daBundle(_ bundle: Bundle = .main) -> Archivio2020? {
-        guard let url = bundle.url(forResource: "archivio-2020", withExtension: "json"),
+        guard let url = bundle.url(forResource: "diario-esempio", withExtension: "json"),
               let dati = try? Data(contentsOf: url) else { return nil }
         return try? JSONDecoder().decode(Archivio2020.self, from: dati)
     }

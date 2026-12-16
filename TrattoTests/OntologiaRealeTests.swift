@@ -141,6 +141,17 @@ struct OntologiaRealeTests {
         }
     }
 
+    @Test("il diario di esempio si carica e i suoi conteggi tornano")
+    func diarioDiEsempio() throws {
+        let seed = try #require(Self.seed)
+        let a = try #require(Archivio2020.daBundle(Bundle(for: Ancora.self))
+                             ?? Archivio2020.daBundle(.main))
+        #expect(a.eventi.count == a.conteggi.eventi)
+        #expect(a.pasti.count == a.conteggi.pasti)
+        let noti = Set(seed.ingredienti.map(\.id))
+        #expect(a.pasti.allSatisfy { noti.isSuperset(of: $0.canonici) })
+    }
+
     @Test("le etichette dei gruppi restano quelle poche di conoscenza comune")
     func gruppiSobri() throws {
         let seed = try #require(Self.seed)

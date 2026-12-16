@@ -241,6 +241,23 @@
         }
       }
     },
+    "A 7-level ordinal scale with its own labels and illustrations, ordered from the most compact form (1) to liquid (7). It is not the Bristol scale and the values must not be read as such.": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scala ordinale a 7 livelli con etichette e illustrazioni proprie, ordinata dalla forma piu' compatta (1) alla liquida (7). Non e' la scala di Bristol e i valori non vanno letti come tali."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A 7-level ordinal scale with its own labels and illustrations, ordered from the most compact form (1) to liquid (7). It is not the Bristol scale and the values must not be read as such."
+          }
+        }
+      }
+    },
     "A bundle with one observation per event. Every code always carries the local coding.": {
       "localizations": {
         "it": {
@@ -273,6 +290,23 @@
         }
       }
     },
+    "A diary invented as an example": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A diary invented as an example"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un diario inventato come esempio"
+          }
+        }
+      }
+    },
     "A diary records what happens. A comparison makes something happen on purpose, and that is a different kind of evidence.": {
       "localizations": {
         "it": {
@@ -285,6 +319,40 @@
           "stringUnit": {
             "state": "translated",
             "value": "A diary records what happens. A comparison makes something happen on purpose, and that is a different kind of evidence."
+          }
+        }
+      }
+    },
+    "A little": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poca"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A little"
+          }
+        }
+      }
+    },
+    "A lot": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanta"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A lot"
           }
         }
       }
@@ -353,6 +421,23 @@
         }
       }
     },
+    "Afternoon snack": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Merenda"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afternoon snack"
+          }
+        }
+      }
+    },
     "An app that named a culprit anyway would not be more useful. It would be confidently wrong, and it might take a food away from you for years.": {
       "localizations": {
         "it": {
@@ -365,6 +450,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "An app that named a culprit anyway would not be more useful. It would be confidently wrong, and it might take a food away from you for years."
+          }
+        }
+      }
+    },
+    "Any difference (two-sided)": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una differenza qualsiasi (bilaterale)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Any difference (two-sided)"
           }
         }
       }
@@ -593,6 +695,23 @@
         }
       }
     },
+    "Bowel movements per day": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evacuazioni al giorno"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bowel movements per day"
+          }
+        }
+      }
+    },
     "Bowel movements per day (mean)": {
       "localizations": {
         "it": {
@@ -605,6 +724,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bowel movements per day (mean)"
+          }
+        }
+      }
+    },
+    "Breakfast": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colazione"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Breakfast"
           }
         }
       }
@@ -737,6 +873,23 @@
         }
       }
     },
+    "Comparison": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confronto"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparison"
+          }
+        }
+      }
+    },
     "Comparisons": {
       "localizations": {
         "it": {
@@ -801,6 +954,23 @@
         }
       }
     },
+    "Consistency, from 0 to 5": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consistency, from 0 to 5"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consistenza, da 0 a 5"
+          }
+        }
+      }
+    },
     "Consistency, the 0-5 scale of 2020": {
       "localizations": {
         "it": {
@@ -813,6 +983,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Consistency, the 0-5 scale of 2020"
+          }
+        }
+      }
+    },
+    "Consistent with an effect": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coerente con un effetto"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consistent with an effect"
           }
         }
       }
@@ -881,6 +1068,23 @@
         }
       }
     },
+    "Cracked": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con crepe"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cracked"
+          }
+        }
+      }
+    },
     "Data Science coursework, May–July 2020": {
       "localizations": {
         "it": {
@@ -909,6 +1113,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Day"
+          }
+        }
+      }
+    },
+    "Day with at least one bowel movement outside the middle range": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giornata con almeno un'evacuazione fuori dall'intervallo centrale"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Day with at least one bowel movement outside the middle range"
           }
         }
       }
@@ -993,6 +1214,23 @@
         }
       }
     },
+    "Dinner": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cena"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dinner"
+          }
+        }
+      }
+    },
     "Discomfort before a bowel movement, the 0-5 scale of 2020": {
       "localizations": {
         "it": {
@@ -1005,6 +1243,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Discomfort before a bowel movement, the 0-5 scale of 2020"
+          }
+        }
+      }
+    },
+    "Discomfort, from 0 to 5": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discomfort, from 0 to 5"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fastidio, da 0 a 5"
           }
         }
       }
@@ -1185,6 +1440,23 @@
         }
       }
     },
+    "Evening snack": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spuntino della sera"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evening snack"
+          }
+        }
+      }
+    },
     "Events, meals expanded one row per ingredient, and a daily file with outcomes, context and coverage. This is the road to R.": {
       "localizations": {
         "it": {
@@ -1245,6 +1517,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Exact p"
+          }
+        }
+      }
+    },
+    "Example diary": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Example diary"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diario di esempio"
           }
         }
       }
@@ -1505,6 +1794,23 @@
         }
       }
     },
+    "Hard pellets": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palline dure"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hard pellets"
+          }
+        }
+      }
+    },
     "Here 0 was the best value: the two scales of 2020 ran in opposite directions.": {
       "localizations": {
         "it": {
@@ -1745,6 +2051,23 @@
         }
       }
     },
+    "Inconclusive": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non concludente"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inconclusive"
+          }
+        }
+      }
+    },
     "Ingredients": {
       "localizations": {
         "it": {
@@ -1841,6 +2164,108 @@
         }
       }
     },
+    "Liquid": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liquida"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liquid"
+          }
+        }
+      }
+    },
+    "Liquid, with no solid pieces": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liquida, senza pezzi solidi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liquid, with no solid pieces"
+          }
+        }
+      }
+    },
+    "Logged": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registrato"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logged"
+          }
+        }
+      }
+    },
+    "Lumpy": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grumosa"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumpy"
+          }
+        }
+      }
+    },
+    "Lunch": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pranzo"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lunch"
+          }
+        }
+      }
+    },
+    "Made-up data: nobody lived these days. They show what a diary looks like, and they enter no calculation.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Made-up data: nobody lived these days. They show what a diary looks like, and they enter no calculation."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dati inventati: nessuno ha vissuto questi giorni. Mostrano che aspetto ha un diario e non entrano in nessun calcolo."
+          }
+        }
+      }
+    },
     "Meal": {
       "localizations": {
         "it": {
@@ -1905,6 +2330,23 @@
         }
       }
     },
+    "Mean daily pain (0-10)": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolore medio giornaliero (0-10)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mean daily pain (0-10)"
+          }
+        }
+      }
+    },
     "Median": {
       "localizations": {
         "it": {
@@ -1953,6 +2395,40 @@
         }
       }
     },
+    "Morning snack": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spuntino del mattino"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Morning snack"
+          }
+        }
+      }
+    },
+    "Mushy": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poltiglia"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mushy"
+          }
+        }
+      }
+    },
     "Nearby days still resemble each other too much to be treated as independent observations.": {
       "localizations": {
         "it": {
@@ -1985,6 +2461,23 @@
         }
       }
     },
+    "No detectable effect": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun effetto rilevabile"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No detectable effect"
+          }
+        }
+      }
+    },
     "No meals recorded yet.": {
       "localizations": {
         "it": {
@@ -2001,6 +2494,23 @@
         }
       }
     },
+    "Normal": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normale"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal"
+          }
+        }
+      }
+    },
     "Not all the pairs are finished. Looking at the result now and deciding whether to go on would break the test: the exact p is only valid if the number of pairs was fixed in advance.": {
       "localizations": {
         "it": {
@@ -2013,6 +2523,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Not all the pairs are finished. Looking at the result now and deciding whether to go on would break the test: the exact p is only valid if the number of pairs was fixed in advance."
+          }
+        }
+      }
+    },
+    "Not finished yet": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non ancora finito"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not finished yet"
           }
         }
       }
@@ -2205,6 +2732,57 @@
           "stringUnit": {
             "state": "translated",
             "value": "Off by default. Stool form has a SNOMED CT concept but no LOINC code at all (the only «Bristol» in LOINC is a cigarette brand); pain from 0 to 10 does have a public LOINC code. SNOMED CT, however, is not free in Italy, which is not a member country: this is why the local coding is always there and the external ones are added only if you want them."
+          }
+        }
+      }
+    },
+    "One compact piece with a lumpy surface": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un unico pezzo compatto, con la superficie a grumi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One compact piece with a lumpy surface"
+          }
+        }
+      }
+    },
+    "One long piece with cracks on the surface": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un unico pezzo allungato, con delle crepe sopra"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One long piece with cracks on the surface"
+          }
+        }
+      }
+    },
+    "One long piece, smooth and soft": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un unico pezzo allungato, liscio e morbido"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One long piece, smooth and soft"
           }
         }
       }
@@ -2433,6 +3011,40 @@
         }
       }
     },
+    "Perceived bloating (0-10)": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gonfiore percepito (0-10)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perceived bloating (0-10)"
+          }
+        }
+      }
+    },
+    "Perceived urgency (0-10)": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Urgenza percepita (0-10)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perceived urgency (0-10)"
+          }
+        }
+      }
+    },
     "Period observed: %@ to %@": {
       "localizations": {
         "en": {
@@ -2477,6 +3089,40 @@
           "stringUnit": {
             "state": "translated",
             "value": "Produced by Tratto, a diary kept by the patient. Data not verified by a third party."
+          }
+        }
+      }
+    },
+    "Protocol changed after it was frozen": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Piano cambiato dopo il congelamento"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Protocol changed after it was frozen"
+          }
+        }
+      }
+    },
+    "Ragged pieces, mushy texture": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pezzi sfrangiati, consistenza di poltiglia"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ragged pieces, mushy texture"
           }
         }
       }
@@ -2641,6 +3287,40 @@
         }
       }
     },
+    "Self-reported 0-10 numeric scale, recorded once a day.": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scala numerica 0-10 auto-riferita, una rilevazione al giorno."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Self-reported 0-10 numeric scale, recorded once a day."
+          }
+        }
+      }
+    },
+    "Separate hard pellets, hard to pass": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palline separate e dure, difficili da espellere"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Separate hard pellets, hard to pass"
+          }
+        }
+      }
+    },
     "Settings": {
       "localizations": {
         "it": {
@@ -2669,6 +3349,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Shape of the plan"
+          }
+        }
+      }
+    },
+    "Share of days outside the middle range": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quota di giornate fuori dall'intervallo centrale"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share of days outside the middle range"
           }
         }
       }
@@ -2737,6 +3434,23 @@
         }
       }
     },
+    "Smooth": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liscia"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smooth"
+          }
+        }
+      }
+    },
     "So far stool form clusters on the same few values: with this little variety, an effect would have little room to show itself.": {
       "localizations": {
         "it": {
@@ -2749,6 +3463,40 @@
           "stringUnit": {
             "state": "translated",
             "value": "So far stool form clusters on the same few values: with this little variety, an effect would have little room to show itself."
+          }
+        }
+      }
+    },
+    "Soft pieces": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pezzi morbidi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soft pieces"
+          }
+        }
+      }
+    },
+    "Soft pieces with clear-cut edges": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pezzi morbidi con i bordi ben definiti"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soft pieces with clear-cut edges"
           }
         }
       }
@@ -2781,6 +3529,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Stool form"
+          }
+        }
+      }
+    },
+    "Stool form (local 1-7 scale)": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forma delle feci (scala locale 1-7)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stool form (local 1-7 scale)"
           }
         }
       }
@@ -3069,6 +3834,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "The structure follows published reintroduction protocols. The block lengths do not: they come from how much your own numbers carry over from one day to the next."
+          }
+        }
+      }
+    },
+    "The target makes it worse (one-sided)": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il bersaglio peggiora le cose (unilaterale)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The target makes it worse (one-sided)"
           }
         }
       }
@@ -3793,6 +4575,23 @@
         }
       }
     },
+    "Which meals got recorded": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Which meals got recorded"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quali pasti sono stati registrati"
+          }
+        }
+      }
+    },
     "Who needs this diary anyway": {
       "localizations": {
         "it": {
@@ -3885,6 +4684,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Worst abdominal pain in the last 24 hours"
+          }
+        }
+      }
+    },
+    "Worst abdominal pain in the last 24 hours (0-10)": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peggior dolore addominale nelle ultime 24 ore (0-10)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Worst abdominal pain in the last 24 hours (0-10)"
           }
         }
       }
@@ -4033,6 +4849,23 @@
         }
       }
     },
+    "dates that could not be read": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "date non interpretabili"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dates that could not be read"
+          }
+        }
+      }
+    },
     "days of %lld": {
       "localizations": {
         "it": {
@@ -4045,6 +4878,40 @@
           "stringUnit": {
             "state": "translated",
             "value": "days of %lld"
+          }
+        }
+      }
+    },
+    "duplicate entries in the lists": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "voci duplicate in anagrafica"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "duplicate entries in the lists"
+          }
+        }
+      }
+    },
+    "empty event rows, discarded": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "righe di evento vuote, scartate"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "empty event rows, discarded"
           }
         }
       }
@@ -4093,6 +4960,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "foods"
+          }
+        }
+      }
+    },
+    "foods with no category": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "alimenti senza categoria"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "foods with no category"
           }
         }
       }
@@ -4161,6 +5045,23 @@
         }
       }
     },
+    "missing values in events": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "valori mancanti negli eventi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "missing values in events"
+          }
+        }
+      }
+    },
     "no data": {
       "localizations": {
         "it": {
@@ -4173,6 +5074,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "no data"
+          }
+        }
+      }
+    },
+    "non-numeric values": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "valori non numerici"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "non-numeric values"
           }
         }
       }
@@ -4221,6 +5139,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "pain %lld"
+          }
+        }
+      }
+    },
+    "references to entries that do not exist": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "riferimenti a voci inesistenti"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "references to entries that do not exist"
           }
         }
       }
@@ -4317,839 +5252,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "≥ %@ points"
-          }
-        }
-      }
-    },
-    "Hard pellets": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Palline dure"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hard pellets"
-          }
-        }
-      }
-    },
-    "Lumpy": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Grumosa"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lumpy"
-          }
-        }
-      }
-    },
-    "Cracked": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Con crepe"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cracked"
-          }
-        }
-      }
-    },
-    "Smooth": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Liscia"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Smooth"
-          }
-        }
-      }
-    },
-    "Soft pieces": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pezzi morbidi"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Soft pieces"
-          }
-        }
-      }
-    },
-    "Mushy": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Poltiglia"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mushy"
-          }
-        }
-      }
-    },
-    "Liquid": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Liquida"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Liquid"
-          }
-        }
-      }
-    },
-    "Separate hard pellets, hard to pass": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Palline separate e dure, difficili da espellere"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Separate hard pellets, hard to pass"
-          }
-        }
-      }
-    },
-    "One compact piece with a lumpy surface": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un unico pezzo compatto, con la superficie a grumi"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "One compact piece with a lumpy surface"
-          }
-        }
-      }
-    },
-    "One long piece with cracks on the surface": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un unico pezzo allungato, con delle crepe sopra"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "One long piece with cracks on the surface"
-          }
-        }
-      }
-    },
-    "One long piece, smooth and soft": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un unico pezzo allungato, liscio e morbido"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "One long piece, smooth and soft"
-          }
-        }
-      }
-    },
-    "Soft pieces with clear-cut edges": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pezzi morbidi con i bordi ben definiti"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Soft pieces with clear-cut edges"
-          }
-        }
-      }
-    },
-    "Ragged pieces, mushy texture": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pezzi sfrangiati, consistenza di poltiglia"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ragged pieces, mushy texture"
-          }
-        }
-      }
-    },
-    "Liquid, with no solid pieces": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Liquida, senza pezzi solidi"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Liquid, with no solid pieces"
-          }
-        }
-      }
-    },
-    "Breakfast": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Colazione"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Breakfast"
-          }
-        }
-      }
-    },
-    "Morning snack": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Spuntino del mattino"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Morning snack"
-          }
-        }
-      }
-    },
-    "Lunch": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pranzo"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lunch"
-          }
-        }
-      }
-    },
-    "Afternoon snack": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Merenda"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afternoon snack"
-          }
-        }
-      }
-    },
-    "Dinner": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cena"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dinner"
-          }
-        }
-      }
-    },
-    "Evening snack": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Spuntino della sera"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Evening snack"
-          }
-        }
-      }
-    },
-    "Logged": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Registrato"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Logged"
-          }
-        }
-      }
-    },
-    "A little": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Poca"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A little"
-          }
-        }
-      }
-    },
-    "Normal": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Normale"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Normal"
-          }
-        }
-      }
-    },
-    "A lot": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tanta"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A lot"
-          }
-        }
-      }
-    },
-    "Stool form (local 1-7 scale)": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Forma delle feci (scala locale 1-7)"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stool form (local 1-7 scale)"
-          }
-        }
-      }
-    },
-    "Bowel movements per day": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Evacuazioni al giorno"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bowel movements per day"
-          }
-        }
-      }
-    },
-    "Worst abdominal pain in the last 24 hours (0-10)": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Peggior dolore addominale nelle ultime 24 ore (0-10)"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Worst abdominal pain in the last 24 hours (0-10)"
-          }
-        }
-      }
-    },
-    "Perceived urgency (0-10)": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Urgenza percepita (0-10)"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Perceived urgency (0-10)"
-          }
-        }
-      }
-    },
-    "Perceived bloating (0-10)": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gonfiore percepito (0-10)"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Perceived bloating (0-10)"
-          }
-        }
-      }
-    },
-    "Day with at least one bowel movement outside the middle range": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Giornata con almeno un'evacuazione fuori dall'intervallo centrale"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Day with at least one bowel movement outside the middle range"
-          }
-        }
-      }
-    },
-    "A 7-level ordinal scale with its own labels and illustrations, ordered from the most compact form (1) to liquid (7). It is not the Bristol scale and the values must not be read as such.": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Scala ordinale a 7 livelli con etichette e illustrazioni proprie, ordinata dalla forma piu' compatta (1) alla liquida (7). Non e' la scala di Bristol e i valori non vanno letti come tali."
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A 7-level ordinal scale with its own labels and illustrations, ordered from the most compact form (1) to liquid (7). It is not the Bristol scale and the values must not be read as such."
-          }
-        }
-      }
-    },
-    "Self-reported 0-10 numeric scale, recorded once a day.": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Scala numerica 0-10 auto-riferita, una rilevazione al giorno."
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Self-reported 0-10 numeric scale, recorded once a day."
-          }
-        }
-      }
-    },
-    "foods with no category": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "alimenti senza categoria"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "foods with no category"
-          }
-        }
-      }
-    },
-    "missing values in events": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "valori mancanti negli eventi"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "missing values in events"
-          }
-        }
-      }
-    },
-    "empty event rows, discarded": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "righe di evento vuote, scartate"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "empty event rows, discarded"
-          }
-        }
-      }
-    },
-    "duplicate entries in the lists": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "voci duplicate in anagrafica"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "duplicate entries in the lists"
-          }
-        }
-      }
-    },
-    "references to entries that do not exist": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "riferimenti a voci inesistenti"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "references to entries that do not exist"
-          }
-        }
-      }
-    },
-    "dates that could not be read": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "date non interpretabili"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "dates that could not be read"
-          }
-        }
-      }
-    },
-    "non-numeric values": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "valori non numerici"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "non-numeric values"
-          }
-        }
-      }
-    },
-    "Mean daily pain (0-10)": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dolore medio giornaliero (0-10)"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mean daily pain (0-10)"
-          }
-        }
-      }
-    },
-    "Share of days outside the middle range": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Quota di giornate fuori dall'intervallo centrale"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Share of days outside the middle range"
-          }
-        }
-      }
-    },
-    "Any difference (two-sided)": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Una differenza qualsiasi (bilaterale)"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Any difference (two-sided)"
-          }
-        }
-      }
-    },
-    "The target makes it worse (one-sided)": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Il bersaglio peggiora le cose (unilaterale)"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The target makes it worse (one-sided)"
-          }
-        }
-      }
-    },
-    "Comparison": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Confronto"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Comparison"
-          }
-        }
-      }
-    },
-    "Consistent with an effect": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Coerente con un effetto"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Consistent with an effect"
-          }
-        }
-      }
-    },
-    "No detectable effect": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nessun effetto rilevabile"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No detectable effect"
-          }
-        }
-      }
-    },
-    "Inconclusive": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Non concludente"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Inconclusive"
-          }
-        }
-      }
-    },
-    "Protocol changed after it was frozen": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Piano cambiato dopo il congelamento"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Protocol changed after it was frozen"
-          }
-        }
-      }
-    },
-    "Not finished yet": {
-      "extractionState": "manual",
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Non ancora finito"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Not finished yet"
           }
         }
       }

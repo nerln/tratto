@@ -114,7 +114,7 @@ l'app produce viene dalla fase 2.
 
 ## Le costanti vengono da dati misurati, non da un manuale
 
-Calcolate su 68 giorni di diario reale con `Strumenti/varianza.py`.
+Calcolate su 68 giorni di diario reale, che non è in questo repository.
 
 | grandezza | valore | conseguenza sul progetto |
 |---|---|---|
@@ -263,14 +263,14 @@ Tratto/
   Parsing/    riconoscimento deterministico + suggeritore on-device
   Export/     CSV, JSON, FHIR
   Views/      schermate, disegni della scala, referto PDF
-  Resources/  seed-ontologia.json (142 voci, bilingue),
+  Resources/  seed-ontologia.json (142 voci, bilingue), diario-esempio.json (inventato),
               Localizable.xcstrings (319 chiavi)
-TrattoTests/  118 prove in 15 suite, fra cui quella che scrive il file d'oro
+TrattoTests/  119 prove in 15 suite, fra cui quella che scrive il file d'oro
 cross/        la versione TypeScript: nucleo condiviso, Electron per Windows,
               Capacitor per Android
 docs/         il sito, servito da GitHub Pages
 fixtures/     golden.json, il contratto fra le due implementazioni
-Strumenti/    nomi_en.py, chiavi.py, traduci.py
+Strumenti/    diario_esempio.py, nomi_en.py, chiavi.py, traduci.py
 ```
 
 ## Le cinque schermate
@@ -285,8 +285,8 @@ Strumenti/    nomi_en.py, chiavi.py, traduci.py
    piano, e il quadro di potenza da leggere prima di impegnarsi.
 5. **Esporta** — referto PDF di una pagina, tre CSV, JSON, bundle FHIR.
 
-Dentro le impostazioni: la lingua, i pasti ricorrenti, i promemoria e la
-schermata «A che cosa serve Tratto».
+Dentro le impostazioni: la lingua, i pasti ricorrenti, i promemoria, la
+schermata «A che cosa serve Tratto» e un diario di esempio, con dati inventati.
 
 ## L'esportazione
 

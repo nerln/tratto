@@ -16,13 +16,11 @@ struct ArchivioView: View {
             if let a = archivio {
                 VStack(alignment: .leading, spacing: 20) {
                     intestazione(a)
-                    Nota(colore: .orange, testo: Text("These numbers use different scales from the ones in use now and are not comparable. «Consistency» ran from 0 to 5 with 0 as the worst value and rose monotonically: it is not the seven-level scale used today, whose best value sits in the middle. It is not converted, it enters no calculation, and it is never added to new data. The period also falls in the months right after lockdown, with hours, diet and stress that are hard to repeat."))
+                    Nota(colore: .orange, testo: Text("Made-up data: nobody lived these days. They show what a diary looks like, and they enter no calculation."))
                     numeri(a)
                     consistenza(a)
                     fastidio(a)
                     fasce(a)
-                    qualita(a)
-                    metodo
                 }
                 .padding()
                 .frame(maxWidth: 720)
@@ -31,12 +29,12 @@ struct ArchivioView: View {
                 Text("Archive not available.").foregroundStyle(.secondary).padding()
             }
         }
-        .navigationTitle("2020 archive")
+        .navigationTitle("Example diary")
     }
 
     private func intestazione(_ a: Archivio2020) -> some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text("Data Science coursework, May–July 2020").font(.headline)
+            Text("A diary invented as an example").font(.headline)
             if let periodo = periodoLeggibile(a) {
                 Text(periodo).font(.subheadline).foregroundStyle(.secondary)
             }
@@ -62,18 +60,11 @@ struct ArchivioView: View {
                 Pillola(valore: "\(c.eventi)", etichetta: "events")
                 Pillola(valore: "\(c.pasti)", etichetta: "meals")
             }
-            HStack(spacing: 10) {
-                Pillola(valore: "\(c.alimenti)", etichetta: "foods")
-                Pillola(valore: "\(c.condimenti)", etichetta: "condiments")
-                Pillola(valore: "\(c.portate)", etichetta: "courses")
-            }
-            Text("The two lists were kept separate but overlapped: carrot, tuna, parmesan, fennel, sausage and eggs appeared in both. In today's catalogue they are a single entry.")
-                .font(.caption).foregroundStyle(.secondary)
         }
     }
 
     private func consistenza(_ a: Archivio2020) -> some View {
-        Sezione("Consistency, the 0-5 scale of 2020") {
+        Sezione("Consistency, from 0 to 5") {
             let d = a.distribuzioneConsistenza
             Chart(0...5, id: \.self) { livello in
                 BarMark(x: .value("Level", "\(livello)"),
@@ -82,13 +73,11 @@ struct ArchivioView: View {
                 .cornerRadius(3)
             }
             .frame(height: 130)
-            Text("0 was the worst value and 5 the best. Three quarters of the observations sit on two adjacent levels: the scale was used little more than halfway.")
-                .font(.caption).foregroundStyle(.secondary)
         }
     }
 
     private func fastidio(_ a: Archivio2020) -> some View {
-        Sezione("Discomfort before a bowel movement, the 0-5 scale of 2020") {
+        Sezione("Discomfort, from 0 to 5") {
             let d = a.distribuzioneFastidio
             Chart(0...5, id: \.self) { livello in
                 BarMark(x: .value("Level", "\(livello)"),
@@ -97,13 +86,11 @@ struct ArchivioView: View {
                 .cornerRadius(3)
             }
             .frame(height: 130)
-            Text("Here 0 was the best value: the two scales of 2020 ran in opposite directions.")
-                .font(.caption).foregroundStyle(.secondary)
         }
     }
 
     private func fasce(_ a: Archivio2020) -> some View {
-        Sezione("Which meals actually got recorded") {
+        Sezione("Which meals got recorded") {
             Chart(a.pastiPerFascia, id: \.chiave) { voce in
                 BarMark(x: .value("Times", voce.conteggio),
                         y: .value("Slot", voce.etichetta))
@@ -111,39 +98,6 @@ struct ArchivioView: View {
                     .cornerRadius(3)
             }
             .frame(height: 170)
-            Text("Over 59 days, breakfast appears 25 times and the morning snack once. That is not carelessness: a trip to the bathroom is memorable, a breakfast identical to every other one is not. It is why today you can answer «nothing» with one tap.")
-                .font(.caption).foregroundStyle(.secondary)
-        }
-    }
-
-    private func qualita(_ a: Archivio2020) -> some View {
-        Sezione("What came up on re-reading the data") {
-            ForEach(a.qualita) { q in
-                HStack {
-                    Text(LocalizedStringKey(q.chiaveDescrizione)).font(.callout)
-                    Spacer()
-                    Text(verbatim: "\(q.conteggio)")
-                        .font(.callout.monospacedDigit()).foregroundStyle(.secondary)
-                }
-            }
-        }
-    }
-
-    private var metodo: some View {
-        Sezione("Why those results did not hold") {
-            VStack(alignment: .leading, spacing: 10) {
-                Riga(Text("The daily score was assigned to every food eaten that day. Two foods always eaten together cannot be told apart, by any calculation."))
-                Riga(Text("The score was then «validated» by correlating it with mean consistency and mean discomfort. But it was computed from those two numbers: the correlation of 0.84 was the score correlating with itself."))
-                Riga(Text("Eighty-three foods were compared with no correction for the number of comparisons, and only seven of them appeared in at least ten meals."))
-                Riga(Text("Only 26 days out of 68 had at least three meals recorded. On the rest, what was eaten was largely unknown."))
-            }
-        }
-    }
-
-    private func Riga(_ t: Text) -> some View {
-        HStack(alignment: .top, spacing: 8) {
-            Circle().fill(Color.secondary.opacity(0.5)).frame(width: 5, height: 5).padding(.top, 7)
-            t.font(.callout).fixedSize(horizontal: false, vertical: true)
         }
     }
 }

@@ -70,10 +70,7 @@ struct PreferenzeView: View {
 
                 Section {
                     Button("What Tratto is for") { mostraScopo = true }
-                    // Il diario del 2020 e' personale e non sta nel repository pubblico.
-                    if Archivio2020.daBundle() != nil {
-                        NavigationLink("2020 archive") { ArchivioView() }
-                    }
+                    NavigationLink("Example diary") { ArchivioView() }
                 }
 
                 Section("Version") {
